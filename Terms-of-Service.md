@@ -1,9 +1,11 @@
 Endurance Dex Terms of Service
 
 Usage
+
 By using Endurance Dex you acknowledge and accept all of the following terms and conditions. If you do not acknowledge and accept the terms and conditions do NOT use WEC Dex.
 
 Conduct
+
 Any method used thats sole purpose is to gain an unfair advantage over other players is strictly prohibited and is considered cheating which will result in punishment.
 
 If an exploit/glitch is discovered we ask that you report it to the Endurance Dex Staff in order to fix the exploit/glitch as soon as possible and to make the experience as enjoyable as possible for all players and keep it fair. If it is discovered that a player withheld information about an exploit/glitch it will result in punishment.

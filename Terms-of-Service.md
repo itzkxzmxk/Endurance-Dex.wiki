@@ -2,7 +2,7 @@ Endurance Dex Terms of Service
 
 Usage
 
-By using Endurance Dex you acknowledge and accept all of the following terms and conditions. If you do not acknowledge and accept the terms and conditions do NOT use WEC Dex.
+By using Endurance Dex you acknowledge and accept all of the following terms and conditions. If you do not acknowledge and accept the terms and conditions do NOT use Endurance Dex.
 
 Conduct
 
